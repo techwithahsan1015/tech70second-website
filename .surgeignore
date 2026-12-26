@@ -1,0 +1,4 @@
+*.py
+qa/list.json
+.surge/
+*.bak-*

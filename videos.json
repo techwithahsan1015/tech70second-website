@@ -1,0 +1,71 @@
+{
+  "_note": "নতুন ভিডিও পাবলিশ হলে শুধু এখানে একটা এন্ট্রি যোগ করুন, তারপর: python3 build.py && surge . tech70second.surge.sh",
+  "reels": [
+    {
+      "yt": "RXRz8BcPrZM",
+      "title": "GPU-র দাম বাড়বে? নতুন চিপ রপ্তানি নিয়ন্ত্রণ",
+      "alt": "GPU-র দাম বাড়বে? নতুন চিপ রপ্তানি নিয়ন্ত্রণ — ভিডিওর থাম্বনেইল",
+      "thumb": "assets/reel-gpu-thumb.jpg",
+      "duration": "১:০৭",
+      "platform": "ইউটিউব শর্টস",
+      "badge": "নতুন",
+      "date": "2026-12-23"
+    },
+    {
+      "yt": "OKYdb6MHbjI",
+      "title": "একই দিনে দুটো নতুন AI মডেল — Muse Glimmer 1.5 আর Gemini Helium",
+      "alt": "Muse Glimmer 1.5 ও Gemini Helium — ভিডিওর থাম্বনেইল",
+      "thumb": "assets/reel-muse-thumb.jpg",
+      "duration": "১:১১",
+      "platform": "ইউটিউব শর্টস",
+      "badge": "আগের পর্ব",
+      "date": "2026-12-20"
+    },
+    {
+      "yt": "5SAgY3bht6g",
+      "title": "আপনার মুখ দিয়ে AI ভিডিও এখন থেকে আটকে যাবে | HeyGen Identity Vault",
+      "alt": "HeyGen Identity Vault — ভিডিওর থাম্বনেইল",
+      "thumb": "assets/reel-heygen-thumb.jpg",
+      "duration": "১:১১",
+      "platform": "ইউটিউব শর্টস",
+      "badge": "আগের পর্ব",
+      "date": "2026-12-19"
+    },
+    {
+      "yt": "5eV9ZgGTaMM",
+      "title": "Claude Code-কে ১০x বানানোর ৫টা ফ্রি প্লাগিন",
+      "alt": "Claude Code-এর ৫টা ফ্রি প্লাগিন — ভিডিওর থাম্বনেইল",
+      "thumb": "assets/reel-plugins-thumb.jpg",
+      "duration": "১:১০",
+      "platform": "ইউটিউব শর্টস",
+      "badge": "আগের পর্ব",
+      "date": "2026-12-16"
+    },
+    {
+      "yt": "_179HtfntPY",
+      "title": "GPT-6.3 Astra: শব্দ শুনে ৩ডি দৃশ্য বোঝে",
+      "alt": "GPT-6.3 Astra শব্দ শুনে ৩ডি দৃশ্য বোঝে — ভিডিওর থাম্বনেইল",
+      "thumb": "assets/reel-astra-thumb.jpg",
+      "duration": "০:৫৬",
+      "platform": "ইউটিউব শর্টস",
+      "badge": "আগের পর্ব",
+      "date": "2026-12-16"
+    },
+    {
+      "yt": "fb2JTT_0yZE",
+      "title": "NVIDIA চীনকে AI চিপ পাঠানো বন্ধ করল",
+      "alt": "NVIDIA চীনকে AI চিপ পাঠানো বন্ধ করল — ভিডিওর থাম্বনেইল",
+      "thumb": "assets/reel-nvidia-thumb.jpg",
+      "duration": "০:৩৫",
+      "platform": "ইউটিউব শর্টস",
+      "badge": "আগের পর্ব",
+      "date": "2026-12-15"
+    }
+  ],
+  "upcoming": [
+    "ফোনে ভিডিও এডিট করে চ্যানেল চালাবেন যেভাবে",
+    "ফ্রি AI টুল দিয়ে ছবি এডিট — কোনো টাকা ছাড়াই",
+    "এই ৩টি সেটিংস বদলালেই পুরনো ফোন নতুনের মতো চলবে"
+  ],
+  "slots": 6
+}

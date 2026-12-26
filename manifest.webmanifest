@@ -1,0 +1,16 @@
+{
+  "name": "Tech 70 Second",
+  "short_name": "Tech 70 Sec",
+  "description": "সহজ বাংলায় টেক, AI ও প্রযুক্তির খবর — প্রতিটি ভিডিও ৭০ সেকেন্ডে।",
+  "lang": "bn",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#12100D",
+  "theme_color": "#12100D",
+  "icons": [
+    { "src": "assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

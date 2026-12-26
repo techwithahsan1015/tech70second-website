@@ -1,0 +1,5 @@
+.surge/
+*.bak-*
+__pycache__/
+*.pyc
+qa/list.json
