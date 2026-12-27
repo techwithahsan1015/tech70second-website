@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /404.html
 
-Sitemap: https://tech70second.surge.sh/sitemap.xml
+Sitemap: https://techwithahsan1015.github.io/tech70second-website/sitemap.xml
