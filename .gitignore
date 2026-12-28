@@ -3,3 +3,4 @@
 __pycache__/
 *.pyc
 qa/list.json
+.vercel
