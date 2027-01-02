@@ -1,20 +1,20 @@
 {
-  "updated": "2027-01-01T07:04:12+06:00",
-  "videos": 6,
+  "updated": "2027-01-02T07:12:00+06:00",
+  "videos": 7,
   "youtube": {
-    "views": 1025,
+    "views": 1041,
     "subscribers": 5
   },
   "tiktok": {
-    "views": 1311,
+    "views": 1362,
     "followers": 1
   },
   "notes": [
-    "yt views = all 6 published shorts (Muse Glimmer+Gemini Helium 698 + Claude plugins 165 + HeyGen Identity Vault 74 + NVIDIA 46 + Astra 33 + GPU 9), from YouTube Studio Shorts content list and channel Shorts tab",
-    "tiktok views = all 5 posts with views (Astra 279 + HeyGen Identity Vault 278 + NVIDIA 272 + Claude plugins 271 + GPU 211), from TikTok video playCount",
+    "yt views = all 7 published shorts (Muse Glimmer 698 + Claude plugins 165 + HeyGen Identity Vault 75 + NVIDIA 46 + Astra 33 + GPU 9 + MAGI-2.5 15), from YouTube Studio Shorts content list and channel Shorts tab",
+    "tiktok views = all 6 posts with views (Astra 279 + HeyGen Identity Vault 278 + NVIDIA 272 + Claude plugins 272 + GPU 211 + MAGI-2.5 50), from TikTok video playCount",
+    "02 Jan 07:12 check: yt 1025 to 1041 (MAGI-2.5 new 15, HeyGen 74 to 75); tiktok 1311 to 1362 (MAGI-2.5 new 50, Claude plugins 271 to 272); subs 5, followers 1",
     "01 Jan 07:04 check: yt 1024 to 1025 (Claude plugins 164 to 165); tiktok 1306 to 1311 (Claude plugins 266 to 271); subs 5, followers 1",
-    "31 Dec 07:05 check: yt 1021 to 1024 (Claude plugins 161 to 164); tiktok 1304 to 1306 (Claude plugins 264 to 266); subs 5, followers 1",
     "basis changed 21 Dec: counter now includes every published video on both platforms (earlier days counted only the 3 cards)",
-    "TikTok lists 6 posts, the 11 Dec post still at 0 views and not counted; Muse Glimmer video is YouTube-only (not posted on TikTok)"
+    "TikTok lists 7 posts, the 11 Dec post still at 0 views and not counted; Muse Glimmer video is YouTube-only (not posted on TikTok)"
   ]
 }
